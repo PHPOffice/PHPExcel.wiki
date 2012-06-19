@@ -1,4 +1,4 @@
-# PHPExcel - Read, Write and Create Spreadsheet documents in PHP - Spreadsheet engine
+## PHPExcel - Read, Write and Create Spreadsheet documents in PHP - Spreadsheet engine
 
 PHPExcel is a Project providing a set of classes for the PHP programming language that allow you to write to and read from different spreadsheet file formats, like Excel (BIFF) .xls, Excel 2007 (OfficeOpenXML) .xlsx, CSV, Libre/OpenOffice Calc .ods, Gnumeric, PDF, HTML, ... This project is built around Microsoft's OpenXML standard and PHP.
 
