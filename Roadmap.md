@@ -78,7 +78,6 @@ Not all of last years objectives were met, but significant elements of the roadm
  Documentation is now available for production releases in Word, Open/Libre Office Write and PDF formats
 
 
-
 In addition, Conditional Formatting was added for the Excel5 Writer; a composer file is now maintained on github, and the library was added to packagist.org
 
 
@@ -149,7 +148,7 @@ Not listed in any particular order as regards releases, here's an overview of th
 
 #General#
 
-	PHP 5.2 has been unsupported since 23rd August 2011, and with PHP 5.5 now in alpha, PHP 5.3.0 will be set as the minimum version requirement for PHPExcel before the end of this year. This allows the use of features introduced in PHP 5.3 such as Closures that can give both memory and performance improvements. Good use of Namespaces would also simplify the process of mocking for unit testing.
+PHP 5.2 has been unsupported since 23rd August 2011, and with PHP 5.5 now in alpha, PHP 5.3.0 will be set as the minimum version requirement for PHPExcel before the end of this year. This allows the use of features introduced in PHP 5.3 such as Closures that can give both memory and performance improvements. Good use of Namespaces would also simplify the process of mocking for unit testing.
 
 -----
 
