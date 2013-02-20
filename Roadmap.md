@@ -92,7 +92,7 @@ Not listed in any particular order as regards releases, here's an overview of th
 
 **Readers**
 
-- Convert XML-based Readers (Excel2007, OOCalc, Gnumeric, Excel2003XML) to use XMLReader rather than SimpleXML, should help performance and reduce memory overheads. - listWorksheetNames() and listWorksheetInfo() methods targeted to use XMLReader for 1.7.9 Release
+- Convert XML-based Readers (Excel2007, OOCalc, Gnumeric, Excel2003XML) to use XMLReader rather than SimpleXML, should help performance and reduce memory overheads. - **listWorksheetNames() and listWorksheetInfo() methods targeted to use XMLReader for 1.7.9 Release**
 
 **Writers**
 
@@ -101,8 +101,8 @@ Not listed in any particular order as regards releases, here's an overview of th
 
 **Internals**
 
-- Convert the Calculation Engine from using Singleton to use Multiton pattern, to prevent cache errors when working with calculations in multiple workbooks. - Targeted for 1.7.9 Release
-- Restructure cell object and cache to eliminate duplication of cell reference (to save memory). - Targeted for 1.7.9 Release
+- Convert the Calculation Engine from using Singleton to use Multiton pattern, to prevent cache errors when working with calculations in multiple workbooks. - **Targeted for 1.7.9 Release**
+- Restructure cell object and cache to eliminate duplication of cell reference (to save memory). - **Targeted for 1.7.9 Release**
 - Rewrite insert/delete column/row methods to take advantage of the cell reference indexing in cache to improve performance.
 - Full support for Array functions in the calculation engine.
 - Support for Row and Column references in the calculation engine.
@@ -133,7 +133,7 @@ Not listed in any particular order as regards releases, here's an overview of th
 - Ensure no compatability problems running PHPExcel with PHP 5.5.
 - Ongoing bugfixing. 
 - Ongoing performance testing and (hopefully) speed and memory improvements. 
-- Implement a documented set of coding standards - PSR2 has been decided as the core standard, though with some allowances until we can enforce PHP >= 5.3.0
+- Implement a documented set of coding standards - **PSR-2 has been decided as the core standard, though with some allowances until we can enforce PHP >= 5.3.0**
 
 **Build Process**
 
