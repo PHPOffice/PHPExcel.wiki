@@ -5,7 +5,7 @@ Now that 2013 has arrived, it's time to summarise what was achieved with PHPExce
 
 ----------
 
-Not all of last years objectives were met, but significant elements of the roadmap were met:
+Not all of last years objectives were met, but significant elements of the roadmap were met, but the following objectives were achieved:
 
 ##Major Development Objectives##
 
@@ -17,7 +17,7 @@ Not all of last years objectives were met, but significant elements of the roadm
 
 - Read Sheet Information without loading entire workbook. 
 
- schir1964's listWorksheetInfo() method was included in the core for all readers.
+ schir1964's listWorksheetInfo() method was included in the core for all readers, and subsequently modified to use XMLReader for much faster performance.
 
 **Writers**
 
@@ -81,6 +81,7 @@ Not all of last years objectives were met, but significant elements of the roadm
 In addition, Conditional Formatting was added for the Excel5 Writer; a composer file is now maintained on github, and the library was added to packagist.org
 
 
+----------
 ----------
 
 
