@@ -136,9 +136,11 @@ The Gnumeric loader has been written to read the format masks for date values ev
 
 Reading Only Data from a Spreadsheet File applies to Readers:
 
+Reader    | Y/N |Reader  | Y/N |Reader        | Y/N |  
+----------|:---:|--------|:---:|--------------|:---:|  
 Excel2007 | YES | Excel5 | YES | Excel2003XML | YES |  
-OOCalc | YES | SYLK | NO | Gnumeric | YES |  
-CSV | NO |  
+OOCalc    | YES | SYLK   | NO  | Gnumeric     | YES |  
+CSV       | NO  |  
 
 ### Reading Only Named WorkSheets from a File
 
@@ -193,9 +195,11 @@ $objPHPExcel = $objReader->load($inputFileName);
 
 Reading Only Named WorkSheets from a File applies to Readers:
 
+Reader    | Y/N |Reader  | Y/N |Reader        | Y/N |  
+----------|:---:|--------|:---:|--------------|:---:|  
 Excel2007 | YES | Excel5 | YES | Excel2003XML | YES |  
-OOCalc | YES | SYLK | NO | Gnumeric | YES |  
-CSV | NO |
+OOCalc    | YES | SYLK   | NO  | Gnumeric     | YES |  
+CSV       | NO  |
 
 ### Reading Only Specific Columns and Rows from a File (Read Filters)
 
@@ -320,9 +324,11 @@ for ($startRow = 2; $startRow <= 65536; $startRow += $chunkSize) {
 
 Using Read Filters applies to:
 
+Reader    | Y/N |Reader  | Y/N |Reader        | Y/N |  
+----------|:---:|--------|:---:|--------------|:---:|  
 Excel2007 | YES | Excel5 | YES | Excel2003XML | YES |  
-OOCalc | YES | SYLK | NO | Gnumeric | YES |  
-CSV | YES |  
+OOCalc    | YES | SYLK   | NO  | Gnumeric     | YES |  
+CSV       | YES |  
 
 ### Combining Multiple Files into a Single PHPExcel Object
 
@@ -365,9 +371,11 @@ Note that using the same sheet index for multiple sheets won't append files into
 
 Combining Multiple Files into a Single PHPExcel Object applies to:
 
-Excel2007 | NO | Excel5 | NO | Excel2003XML | NO |  
-OOCalc | NO | SYLK | YES | Gnumeric | NO |  
-CSV | YES |  
+Reader    | Y/N |Reader  | Y/N |Reader        | Y/N |  
+----------|:---:|--------|:---:|--------------|:---:|  
+Excel2007 | NO  | Excel5 | NO  | Excel2003XML | NO  |  
+OOCalc    | NO  | SYLK   | YES | Gnumeric     | NO  |  
+CSV       | YES |  
 
 ###  Combining Read Filters with the setSheetIndex() method to split a large CSV file across multiple Worksheets
 
@@ -424,9 +432,11 @@ For example, if the filter returned true for cells in the range B2:C3, then with
 
 Splitting a single loaded file across multiple worksheets applies to:
 
-Excel2007 | NO | Excel5 | NO | Excel2003XML | NO |  
-OOCalc | NO | SYLK | NO | Gnumeric | NO |  
-CSV | YES |  
+Reader    | Y/N |Reader  | Y/N |Reader        | Y/N |  
+----------|:---:|--------|:---:|--------------|:---:|  
+Excel2007 | NO  | Excel5 | NO  | Excel2003XML | NO  |  
+OOCalc    | NO  | SYLK   | NO  | Gnumeric     | NO  |  
+CSV       | YES |  
 
 ### Pipe or Tab Separated Value Files
 
@@ -454,9 +464,11 @@ setInputEncoding() | default is UTF-8
 
 Setting CSV delimiter applies to:
 
-Excel2007 | NO | Excel5 | NO | Excel2003XML | NO |  
-OOCalc | NO | SYLK | NO | GnumericNO |  
-CSV | YES |  
+Reader    | Y/N |Reader  | Y/N |Reader        | Y/N |  
+----------|:---:|--------|:---:|--------------|:---:|  
+Excel2007 | NO  | Excel5 | NO  | Excel2003XML | NO  |  
+OOCalc    | NO  | SYLK   | NO  | Gnumeric     | NO  |  
+CSV       | YES |  
 
 ### A Brief Word about the Advanced Value Binder
 
@@ -481,9 +493,11 @@ $objPHPExcel = $objReader->load($inputFileName);
 
 Loading using a Value Binder applies to:
 
-Excel2007 | NO | Excel5 | NO | Excel2003XML | NO |  
-OOCalc | NO | SYLK | NO | Gnumeric | NO |  
-CSV | YES |  
+Reader    | Y/N |Reader  | Y/N |Reader        | Y/N |  
+----------|:---:|--------|:---:|--------------|:---:|  
+Excel2007 | NO  | Excel5 | NO  | Excel2003XML | NO  |  
+OOCalc    | NO  | SYLK   | NO  | Gnumeric     | NO  |  
+CSV       | YES |  
 
 ## Error Handling
 
