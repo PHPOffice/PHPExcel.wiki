@@ -12,7 +12,7 @@ The following software is required to develop using PHPExcel:
  - PHP extension php_xml enabled
  - PHP extension php_gd2 enabled (if not compiled in)
 
- [^phpzip_footnote]: ____php_zip__ is only needed by __PHPExcel_Reader_Excel2007__, __PHPExcel_Writer_Excel2007__ and __PHPExcel_Reader_OOCalc__. In other words, if you need PHPExcel to handle .xlsx or .ods files you will need the zip extension, but otherwise not.You can remove this dependency for writing Excel2007 files (though not yet for reading) by using the PCLZip library that is bundled with PHPExcel. See the FAQ section of this document for details about this. PCLZip does have a dependency on PHP's zlib extension being enabled.
+ [^phpzip_footnote]: __php_zip__ is only needed by __PHPExcel_Reader_Excel2007__, __PHPExcel_Writer_Excel2007__ and __PHPExcel_Reader_OOCalc__. In other words, if you need PHPExcel to handle .xlsx or .ods files you will need the zip extension, but otherwise not. You can remove this dependency for writing Excel2007 files (though not yet for reading) by using the PCLZip library that is bundled with PHPExcel. See the FAQ section of this document for details about this. PCLZip does have a dependency on PHP's zlib extension being enabled.
 
 ### 1.2 Installation instructions
 
@@ -29,8 +29,7 @@ If your web root folder is /var/www/ you may want to create a subfolder called /
 
 ### 1.3 Getting started
 
-A good way to get started is to run some of the tests included in the download.
-
+A good way to get started is to run some of the tests included in the download.  
 Copy the "Examples" folder next to your "Classes" folder from above so you end up with:
 
 /var/www/Examples/01simple.php  
