@@ -1,1 +1,1 @@
-[Prerequisites](Developer Documentation: Prerequisites)
+[Prerequisites](Developer Documentation Prerequisites)
