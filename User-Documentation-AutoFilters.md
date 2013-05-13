@@ -7,5 +7,5 @@
      * [Dynamic Expressions](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Features/Autofilters/04-04-Autofilter-Expressions-Dynamic.md)  
      * [Top-Ten Expressions](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Features/Autofilters/04-05-Autofilter-Expressions-Topten.md)  
  - [Executing Autofilters](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Features/Autofilters/05-Executing-Autofilters.md)  
- - [Autofilter Sorting](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Features/Autofilters/06-Executing-Autofilter-Sorting.md)  
+ - [Autofilter Sorting](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Features/Autofilters/06-Autofilter-Sorting.md)  
 
