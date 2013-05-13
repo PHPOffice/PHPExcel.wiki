@@ -1,2 +1,2 @@
-[Reading Spreadsheet Files](User Documentation Reading Spreadsheet Files)
+[Reading Spreadsheet Files](User Documentation Reading Spreadsheet Files)  
 [Functionality](User Documentation Functionality)
