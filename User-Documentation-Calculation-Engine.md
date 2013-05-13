@@ -1,2 +1,4 @@
-[Supported Functions by Category](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Functions/FunctionListByCategory.md)  
-[Supported Functions by Category](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Functions/FunctionListByName.md)  
+ - [Supported Functions by Category](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Functions/FunctionListByCategory.md)  
+    - [Cube Functions](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Functions/FunctionListByCategory.md#CATEGORY_CUBE)  
+    - [Database Functions](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Functions/FunctionListByCategory.md#CATEGORY_DATABASE)  
+ - [Supported Functions by Category](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Functions/FunctionListByName.md)  
