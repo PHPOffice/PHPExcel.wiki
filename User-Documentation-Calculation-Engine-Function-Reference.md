@@ -1,2 +1,6 @@
  - [Introduction](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/CalculationEngine/FunctionReference/01-Introduction.md)  
  - [General Introduction](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/CalculationEngine/FunctionReference/02-General-Introduction.md)  
+     - [Date and Time Handling](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/CalculationEngine/FunctionReference/02-01-Date-and-Time-Handling.md)  
+ - [Cube Functions](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/CalculationEngine/FunctionReference/03-01-Cube-Functions.md)  
+ - [Database Functions](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/CalculationEngine/FunctionReference/03-02-Database-Functions.md)  
+ - [Date and Time Functions](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/CalculationEngine/FunctionReference/03-03-Date-and-Time-Functions.md)  
