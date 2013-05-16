@@ -4,3 +4,5 @@
  - [Architecture](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/02-Architecture.md)  
  - [Creating a Spreadsheet](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/03-Creating-a-Spreadsheet.md)  
  - [Configuration Settings](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/04-Configuration-Settings.md)  
+ - [Deleting a Workbook](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/05-Deleting-a-Workbook.md)  
+ - [Worksheets](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/06-Worksheets.md)  
