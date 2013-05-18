@@ -1,4 +1,4 @@
-# PHPExcel Developer Documentation
+# PHPExcel Developer Documentation - Quickstart Guide
 
  - [Getting Started](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/01-Getting-Started.md)  
  - [Architecture](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/02-Architecture.md)  
@@ -7,3 +7,4 @@
  - [Deleting a Workbook](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/05-Deleting-a-Workbook.md)  
  - [Worksheets](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/06-Worksheets.md)  
  - [Accessing Cells](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/07-Accessing-Cells.md)  
+ - [Recipes](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/08-Recipes.md)  
