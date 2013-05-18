@@ -8,3 +8,6 @@
  - [Worksheets](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/06-Worksheets.md)  
  - [Accessing Cells](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/07-Accessing-Cells.md)  
  - [Recipes](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/08-Recipes.md)  
+ - [Calculation Engine](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/09-Calculation-Engine.md)  
+ - [Reading and Writing Files](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/10-Reading-and-Writing.md)  
+ - [Appendices](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/11-Appendices.md)  
