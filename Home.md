@@ -6,5 +6,3 @@ Check out the Features this class set provides, such as setting spreadsheet meta
 
 
 ---
-
-[User Documentation List](User documentation)
