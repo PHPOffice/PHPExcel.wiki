@@ -14,3 +14,6 @@
  - [Reader Options](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/ReadingSpreadsheetFiles/04-Reader-Options.md)  
  - [Error Handling](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/ReadingSpreadsheetFiles/05-Error-Handling.md)  
  - [Helper Methods](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/ReadingSpreadsheetFiles/06-Helper-Methods.md)  
+
+---
+[User Documentation List](User Documentation)
