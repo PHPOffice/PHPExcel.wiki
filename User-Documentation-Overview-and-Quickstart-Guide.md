@@ -11,3 +11,6 @@
  - [Calculation Engine](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/09-Calculation-Engine.md)  
  - [Reading and Writing Files](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/10-Reading-and-Writing.md)  
  - [Appendices](https://github.com/PHPOffice/PHPExcel/blob/develop/Documentation/markdown/Overview/11-Appendices.md)  
+
+---
+[User Documentation List](User Documentation)
