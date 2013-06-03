@@ -12,3 +12,5 @@ Documentation only (PDF format)          | 6,934     | 3.99%      |
 PEAR                                     | 2,136     | 1.23%      |
 Phar                                     | 998       | 0.57%      |
 __TOTALS__                               | 173,809   | 100.00%    |
+
+These figures show downloads from the distribution packages available from codeplex. They do not include downloads from github
