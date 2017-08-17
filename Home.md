@@ -7,4 +7,4 @@ Check out the Features this class set provides, such as setting spreadsheet meta
 
 ---
 
-[User Documentation](User Documentation) 
+[User Documentation](wiki/User Documentation) 
